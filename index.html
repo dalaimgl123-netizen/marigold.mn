@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marigold Press — Cold-Pressed Marigold Juice</title>
+  <meta name="description" content="Marigold Press makes cold-pressed marigold juice in seven varieties, grown and bottled with care.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="4.5" fill="var(--ink)"/>
+          <path d="M20 20 C20 20 14 14 14 9 C14 6 16.5 4 19 5.5 C20 6.2 20 8 20 20 Z" fill="var(--marigold)"/>
+          <path d="M20 20 C20 20 26 14 26 9 C26 6 23.5 4 21 5.5 C20 6.2 20 8 20 20 Z" fill="var(--gold)"/>
+          <path d="M20 20 C20 20 14 26 14 31 C14 34 16.5 36 19 34.5 C20 33.8 20 32 20 20 Z" fill="var(--gold)"/>
+          <path d="M20 20 C20 20 26 26 26 31 C26 34 23.5 36 21 34.5 C20 33.8 20 32 20 20 Z" fill="var(--marigold)"/>
+        </svg>
+        <span>Marigold Press</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="#products">Juices</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" id="cart-btn" aria-label="View cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1.4"></circle>
+            <circle cx="18" cy="21" r="1.4"></circle>
+            <path d="M2.5 3h2.2l2.1 12.3a2 2 0 0 0 2 1.7h8.6a2 2 0 0 0 2-1.6L21 7.5H5.2"></path>
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Cold-pressed · Small batch · Field to bottle</p>
+        <h1 class="hero-headline">
+          Most people have never <em>tasted</em> a marigold.
+        </h1>
+        <p class="hero-sub">
+          We grow ours specifically for the press: petals cold-extracted within hours of harvest, bottled without heat, sugar, or shortcuts. What's left is something between a flower and a fruit — and seven ways to drink it.
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">See the juices</a>
+          <a href="#about" class="btn btn-ghost">Our story</a>
+        </div>
+      </div>
+      <div class="hero-petal-field" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== PRODUCTS ===== -->
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">The harvest</p>
+          <h2>Seven marigolds. Seven juices.</h2>
+          <p class="section-sub">Each variety is pressed on its own — no blending, no shortcuts. The flower decides the flavor.</p>
+        </div>
+
+        <div class="shop-toolbar">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M21 21l-4.3-4.3"></path>
+            </svg>
+            <input type="text" id="product-search" placeholder="Search juices..." aria-label="Search juices">
+          </div>
+
+          <div class="sort-field">
+            <label for="product-sort">Sort by</label>
+            <select id="product-sort">
+              <option value="default">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A–Z</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="results-count" id="results-count" aria-live="polite"></p>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Cards injected by js/products.js -->
+        </div>
+
+        <p class="no-results" id="no-results" hidden>No juices match your search.</p>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+      <div class="container about-inner">
+        <div class="about-label">
+          <span class="petal-bullet" aria-hidden="true"></span>
+          <span>Field notes</span>
+        </div>
+        <h2>Grown slow. Pressed fast. Never diluted.</h2>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              Marigold Press started on a half-acre test plot where we wanted to know one thing: could the marigold — a flower most people only know from garden borders and festival garlands — actually be good to drink? Three growing seasons later, the answer is the seven bottles on this page.
+            </p>
+            <p>
+              We work with a small group of growers who plant marigold varieties bred for petal yield and flavor rather than show. Everything is harvested by hand at first light, when the petals hold the most moisture, and pressed the same day. No concentrate, no added sugar, no heat pasteurization that would cook off the flavor we grew for in the first place.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">7</span>
+              <span class="stat-label">marigold varieties pressed</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">&lt;24 hrs</span>
+              <span class="stat-label">from harvest to bottle</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">0</span>
+              <span class="stat-label">added sugar, ever</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT / CTA ===== -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner">
+        <h2>Want to stock Marigold Press, or just ask a question?</h2>
+        <p>We answer everything ourselves — no call center, just us.</p>
+        <a href="mailto:hello@marigoldpress.example" class="btn btn-primary">hello@marigoldpress.example</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Marigold Press</span>
+      <span class="footer-tagline">Petal to bottle.</span>
+    </div>
+  </footer>
+
+  <!-- ===== CART DRAWER ===== -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-drawer-head">
+      <h3>Your basket</h3>
+      <button class="cart-close" id="cart-close" aria-label="Close cart">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+      <!-- injected by main.js -->
+    </div>
+
+    <div class="cart-drawer-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">RM0.00</span>
+      </div>
+      <button class="btn btn-primary cart-checkout" id="cart-checkout" disabled>
+        Checkout — coming soon
+      </button>
+      <p class="cart-note">This is a preview catalog. Online checkout isn't live yet — for now, reach out via the contact section to order.</p>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
